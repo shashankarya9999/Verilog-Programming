@@ -1,5 +1,7 @@
 # Verilog Programming
 
+Little background on me, I am currently a Masters' student at IIT Kharagpur, specializing in Instrumentation and Integrated Electronics. My first exposure to Verilog occurred during my undergrad, through a NPTEL course titled "Hardware Modelling using Verilog" taken by Dr. Indranil Sen Gupta. The code in this repository is mostly from the aforementioned course.
+
 NOTE: I will be using Xilinx Vivado ML Edition 2024.2 version for analysis and synthesis of the digital designs. But if this large software cannot be installed on the local machine, then there is also an option utilizing icarus verilog and GTKwave. I have installed these two softwares on Ubuntu 22.04.05 LTS.
 
 To compile and run Verilog modules using ICARUS,
